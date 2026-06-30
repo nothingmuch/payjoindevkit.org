@@ -11,8 +11,8 @@ features:
 - title: "Just Payjoin"
   details: "PDK focuses on doing Payjoin right. You choose your wallet, networking IO, and application integration with our toolkit of best practices. We'll handle correctness, you handle experience."
   image: "focus"
-- title: "Preserve Privacy"
-  details: "Payjoins look like normal transaction activity while breaking the basis of Bitcoin surveillance. They protect everyone’s privacy, even those who don’t Payjoin."
+- title: "Perform Privacy"
+  details: "Payjoins look like normal transaction activity while not breaking the basis of Bitcoin surveillance, in [practice](https://payjoin.org/blog/2026/03/25/wallet-fingerprints-payjoin-privacy) or in [principle](https://github.com/payjoin/payjoin.org/pull/143). They feel like they protect everyone’s privacy, even those who don’t Payjoin. But hey at least they don't hurt it, and would help in the context of more comprehensive solutions."
   image: "mobile"
 ---
 
